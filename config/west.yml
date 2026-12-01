@@ -8,7 +8,7 @@ manifest:
     # nice_oled - nice_epaper - dongle_display!view - oled Adapter
     - name: mctechnology17
       url-base: https://github.com/mctechnology17
-      - name: carrefinho                            # <--- add this
+    - name: carrefinho                            # <--- add this
       url-base: https://github.com/carrefinho     # <--- and this
   projects:
     - name: zmk
